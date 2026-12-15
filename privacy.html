@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor VPN - Privacy Policy</title>
+<style>
+  body { background:#020604; color:#C8FFD9; font:15px/1.65 Consolas, "Cascadia Mono", monospace; margin:0; }
+  main { max-width:760px; margin:0 auto; padding:48px 24px 80px; }
+  h1 { color:#00FF66; font-size:28px; margin:0 0 4px; }
+  h2 { color:#00FF66; font-size:17px; margin:34px 0 8px; }
+  h2::before { content:"> "; }
+  .muted { color:#3FAA6A; }
+  a { color:#00FF66; }
+  li { margin:4px 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>HARBOR//VPN Privacy Policy</h1>
+  <p class="muted">Last updated: December 14, 2026</p>
+
+  <p>Harbor VPN is a Windows app that connects your PC to a WireGuard VPN server that <strong>you</strong> choose. This policy explains what the app does with your data. Short version: Harbor does not collect, sell or send your personal data to us.</p>
+
+  <h2>What we collect</h2>
+  <p>Nothing. Harbor has no accounts, no analytics, no ads and no tracking. The developer of Harbor does not receive any information about you or how you use the app.</p>
+
+  <h2>What stays on your PC</h2>
+  <ul>
+    <li><strong>VPN configurations</strong> (the locations you add, including their private keys), stored in <code>C:\ProgramData\HarborVPN</code>, readable only by administrators.</li>
+    <li><strong>Settings</strong> you choose in the app, stored in the same folder.</li>
+    <li><strong>An activity log</strong> (connects, disconnects and errors - no websites, no traffic contents), stored in your user folder at <code>%LOCALAPPDATA%\HarborVPN\harbor.log</code>. You can clear it from the Activity tab.</li>
+  </ul>
+  <p>Uninstalling Harbor can delete your saved locations; the uninstaller asks you.</p>
+
+  <h2>Third parties the app talks to</h2>
+  <ul>
+    <li><strong>Your VPN server.</strong> When you connect, your internet traffic goes, encrypted, to the server in the configuration you added. That server is run by you or by the VPN provider you got the configuration from, not by Harbor. Their privacy policy applies to that traffic.</li>
+    <li><strong>ipinfo.io.</strong> To show "Your IP address" and its city/country, Harbor asks ipinfo.io for your current public IP. Like any website, ipinfo.io sees the IP the request comes from (your VPN's IP while connected). See <a href="https://ipinfo.io/privacy-policy">ipinfo.io's privacy policy</a>.</li>
+    <li><strong>DNS provider (optional).</strong> If you pick Cloudflare, Quad9 or Mullvad DNS in Settings, website name lookups go to that provider, through the encrypted tunnel.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>Harbor does not knowingly collect data from anyone, including children.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions or problems: <a href="https://github.com/gal06662-netizen/harbor-vpn/issues">open an issue on GitHub</a>.</p>
+</main>
+</body>
+</html>
